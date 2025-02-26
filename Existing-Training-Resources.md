@@ -1,5 +1,4 @@
-Existing Training Resources
-===========================
+
 
 CLOSER
 ------
