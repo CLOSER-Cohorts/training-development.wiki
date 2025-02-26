@@ -1,2 +1,4 @@
-Welcome to the training-development wiki!
+CLOSER Training development Wiki
+
+
 ----
